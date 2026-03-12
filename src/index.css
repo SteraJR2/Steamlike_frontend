@@ -1,0 +1,314 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  background: linear-gradient(135deg, #1b2838 0%, #2a475e 50%, #1b2838 100%);
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+.welcomeMsg {
+  background-color: lime;
+  color: white;
+  text-shadow: 2px 2px 4px black;
+  border-radius: 10px;
+  padding: 20px;
+}
+.loginMsg {
+  background-color: #646cff;
+  color: white;
+  text-shadow: 2px 2px 4px black;
+  border-radius: 10px;
+  padding: 10px;
+}
+.buttonCounter {
+  width: 100px;
+  height: 40px;
+  border-radius: 20px;
+  margin: 10px;
+  background-color: #646cff;
+  text-shadow: 2px 2px 4px black;
+  font-size: 1rem;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  transition: 0.2s;
+}
+.buttonCounter:hover {
+  font-size: 1.2rem;
+  width: 120px;
+  height: 50px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+.buttonCounter:active {
+  width: 100px;
+  height: 40px;
+  font-size: 1rem;
+}
+.colorDiv {
+  position: relative;
+  color: #1a1a1a;
+  border-radius: 20px;
+  margin-left: 20px;
+  width: 250px;
+  height: 250px;
+  background-color: #c05f54;
+}
+#colorH2 {
+  width: 250px;
+  height: auto;
+  text-align: center;
+  position: absolute;
+  font-size: 2rem;
+  margin-top: 30px;
+}
+#colorInput {
+  margin-top: 20px;
+  width: 80px;
+  height: 40px;
+  border-radius: 10px;
+  border: 0;
+}
+.foodsBtn {
+  width: auto;
+  height: 40px;
+  border-radius: 20px;
+  margin-left: 10px;
+  background-color: #646cff;
+  text-shadow: 2px 2px 4px #1a1a1a;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  transition: 0.2s;
+}
+.foodsBtn:hover {
+  width: auto;
+  height: 45px;
+  font-size: 1.1rem;
+}
+.foodsBtn:active {
+  width: auto;
+  height: 40px;
+  font-size: 1rem;
+}
+.foodsInput {
+  padding: 5px;
+  border-radius: 5px;
+  border: 0;
+  background-color: #c05f54;
+}
+.taskBtn {
+  border-radius: 20px;
+  margin-left: 5px;
+  background-color: #535bf2;
+  text-shadow: 2px 2px 4px #1a1a1a;
+}
+.removeBtn {
+  margin-left: 10px;
+  border-radius: 20px;
+  background-color: red;
+  text-shadow: 2px 2px 4px black;
+}
+.container {
+  position: relative;
+  align-items: center;
+  justify-content: flex-end;
+  color: #242424;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  display: flex;
+  height: 60px;
+  width: auto;
+  padding: 5px;
+  background-color: white;
+}
+.addTaskBtn {
+  width: 80px;
+  height: 45px;
+  margin-left: 10px;
+  background-color: orchid;
+  border-radius: 20px;
+  transition: 0.2s;
+  text-shadow: 1px 1px 3px black;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: 1.2rem;
+}
+.addTaskBtn:hover {
+  width: 90px;
+  height: 50px;
+  border-radius: 25px;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+.addTaskBtn:active {
+  width: 80px;
+  height: 45px;
+  font-size: 1rem;
+}
+.inputTask {
+  width: 280px;
+  height: 30px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 0;
+  background-color: bisque;
+  color: #1a1a1a;
+  font-size: 1.4rem;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  transition: 0.2s;
+}
+.inputTask:hover {
+  width: 290px;
+  height: 35px;
+}
+.clockContainer {
+  border: 10px solid white;
+  border-radius: 30px;
+  padding: 20px;
+  color: red;
+  width: 100%;
+  background-color: black;
+}
+.stopwatchDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 900px;
+  height: 200px;
+  background: darkcyan;
+  border: 10px solid lightcyan;
+  border-radius: 20px;
+}
+.timeLabel {
+  font-size: 6rem;
+  font-family: monospace;
+}
+.startBtn {
+  margin-top: 20px;
+  margin-right: 20px;
+  background-color: lime;
+  border: 5px solid white;
+  border-radius: 20px;
+  font-size: 1.2rem;
+  text-shadow: 2px 2px 4px black;
+  width: 100px;
+  height: 60px;
+}
+.resetBtn {
+  margin-top: 20px;
+  margin-right: 20px;
+  background-color: orange;
+  border: 5px solid white;
+  border-radius: 20px;
+  font-size: 1.2rem;
+  text-shadow: 2px 2px 4px black;
+  width: 100px;
+  height: 60px;
+}
+.stopBtn {
+  margin-top: 20px;
+  margin-right: 20px;
+  background-color: red;
+  border: 5px solid white;
+  border-radius: 20px;
+  font-size: 1.2rem;
+  text-shadow: 2px 2px 4px black;
+  width: 100px;
+  height: 60px;
+}
+.getGamesBtn {
+  background-color: #242424;
+  margin-bottom: 20px;
+}
+.headerCell {
+  background-color: #1b2838;
+}
+.gamesStyle {
+  background-color: #1b2838;
+  margin: auto;
+  width: 600px;
+  display: grid;
+  grid-template-columns: 3fr 2fr 1fr 1fr;
+  border: 3px solid #1b2838;
+  border-radius: 10px;
+  padding-bottom: 10px;
+  gap: 10px;
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  color: rgb(199, 196, 196);
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.397);
+}
+.gridCell {
+  justify-content: center;
+  align-items: center;
+  background-color: #2a475e;
+  border-radius: 10px;
+  padding: 7px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.singleGame {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #1a1a1a;
+  font-size: 2rem;
+  font-weight: bold;
+}
